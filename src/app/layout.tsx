@@ -10,18 +10,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "DINNEPATI SINDHU PRASAD | Software Engineer & AI Specialist",
+  title: "DINNEPATI SINDHU PRASAD | Full Stack Developer & Software Engineer",
   description:
-    "Production portfolio of Dinnepati Sindhu Prasad - Computer Science Engineer specializing in Android Development, Artificial Intelligence, Medical Imaging, and Cloud Computing (AWS/GCP).",
+    "Production portfolio of Dinnepati Sindhu Prasad - Computer Science Engineer specializing in Full Stack Web Development (React/Next.js/FastAPI), Native Android (Kotlin), and Scalable Cloud Systems.",
   keywords: [
     "Dinnepati Sindhu Prasad",
+    "Full Stack Developer",
     "Software Engineer",
+    "React Developer",
+    "Next.js Developer",
+    "FastAPI Developer",
     "Android Developer",
-    "AI Engineer",
     "Cloud Developer",
-    "MONAI Healthcare AI",
-    "Kotlin Developer",
-    "Python AI Specialist",
     "SIMATS Engineering",
     "Chennai Software Developer",
   ],
@@ -32,16 +32,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://github.com/prasad1271",
-    title: "DINNEPATI SINDHU PRASAD | Software Engineer & Cloud Engineer",
+    title: "DINNEPATI SINDHU PRASAD | Full Stack Developer & Software Engineer",
     description:
-      "Cloud Engineering, Android Applications, and Scalable Software Solutions. CGPA 8.93 B.E CSE Student.",
+      "Full Stack Development, Web & Mobile Applications, and Scalable Cloud Solutions. CGPA 8.89 B.E CSE Student.",
     siteName: "Dinnepati Sindhu Prasad Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DINNEPATI SINDHU PRASAD | Software Engineer & Cloud Engineer",
+    title: "DINNEPATI SINDHU PRASAD | Full Stack Developer & Software Engineer",
     description:
-      "Cloud Engineering, Android Applications, and Scalable Software Solutions.",
+      "Full Stack Development, Web & Mobile Applications, and Scalable Cloud Solutions.",
   },
   robots: {
     index: true,

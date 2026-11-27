@@ -12,6 +12,7 @@ import {
   Layers,
   Sparkles,
   CheckCircle,
+  Layout,
 } from "lucide-react";
 import { PORTFOLIO_DATA, SkillCategory } from "@/data/portfolioData";
 
@@ -22,6 +23,8 @@ export const SkillsSection: React.FC = () => {
 
   const getCategoryIcon = (categoryName: string) => {
     switch (categoryName) {
+      case "Frontend Development":
+        return Layout;
       case "Programming":
         return Code2;
       case "Android & Mobile":
@@ -80,7 +83,7 @@ export const SkillsSection: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="mt-4 text-slate-400 text-base sm:text-lg leading-relaxed"
           >
-            Full-stack engineering proficiency spanning high-performance mobile clients, serverless cloud backends, and state-of-the-art medical AI architectures.
+            Full-stack engineering proficiency spanning modern web interfaces, responsive frontend architectures, high-performance mobile clients, and scalable cloud backends.
           </motion.p>
         </div>
 

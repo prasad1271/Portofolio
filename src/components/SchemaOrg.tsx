@@ -20,16 +20,16 @@ export const SchemaOrg: React.FC = () => {
       sameAs: "https://saveetha.ac.in",
     },
     knowsAbout: [
+      "Full Stack Web Development",
       "Software Engineering",
+      "React & Next.js",
+      "TypeScript & JavaScript",
+      "FastAPI & REST APIs",
       "Android Development",
+      "Cloud Computing & Docker",
       "Artificial Intelligence",
-      "Cloud Computing",
-      "MONAI Medical Segmentation",
       "Python",
-      "Kotlin",
       "Java",
-      "AWS Lex",
-      "FastAPI",
     ],
   };
 

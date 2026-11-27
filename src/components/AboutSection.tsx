@@ -14,6 +14,7 @@ import {
   Phone,
   Code2,
   CheckCircle2,
+  Layout,
 } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolioData";
 
@@ -30,7 +31,7 @@ export const AboutSection: React.FC = () => {
     },
     {
       icon: Award,
-      title: "CGPA 8.93",
+      title: "CGPA 8.89",
       subtitle: "Top Tier Academic Record",
       description: "Consistent Excellence & Core CS Mastery",
       badge: "Distinction",
@@ -38,13 +39,13 @@ export const AboutSection: React.FC = () => {
       borderColor: "border-emerald-500/30",
     },
     {
-      icon: Brain,
-      title: "Artificial Intelligence",
-      subtitle: "Deep Learning & Vision",
-      description: "MONAI, PyTorch, YOLO & NLP",
-      badge: "AI Specialist",
-      color: "from-purple-500/20 to-indigo-500/20",
-      borderColor: "border-purple-500/30",
+      icon: Layout,
+      title: "Full Stack Development",
+      subtitle: "End-to-End Web Applications",
+      description: "React 19, Next.js 15, TypeScript & Tailwind",
+      badge: "Full Stack",
+      color: "from-cyan-500/20 to-blue-500/20",
+      borderColor: "border-cyan-500/30",
     },
     {
       icon: Smartphone,
@@ -52,24 +53,24 @@ export const AboutSection: React.FC = () => {
       subtitle: "Native Mobile Engineering",
       description: "Kotlin, Jetpack Compose, Flutter",
       badge: "Mobile Dev",
-      color: "from-cyan-500/20 to-blue-500/20",
-      borderColor: "border-cyan-500/30",
+      color: "from-purple-500/20 to-indigo-500/20",
+      borderColor: "border-purple-500/30",
     },
     {
       icon: Cloud,
-      title: "Cloud Computing",
-      subtitle: "AWS & Serverless Microservices",
-      description: "AWS Lex, S3, IAM, GCP Cloud Run",
-      badge: "Cloud Infra",
+      title: "Backend & Cloud",
+      subtitle: "FastAPI, Docker & Serverless",
+      description: "FastAPI, GCP Cloud Run, AWS S3 & IAM",
+      badge: "Backend & Infra",
       color: "from-amber-500/20 to-orange-500/20",
       borderColor: "border-amber-500/30",
     },
     {
-      icon: Stethoscope,
-      title: "Medical Imaging",
-      subtitle: "Healthcare AI Innovation",
-      description: "3D CBCT Mesh Segmentation",
-      badge: "Research AI",
+      icon: Brain,
+      title: "Artificial Intelligence",
+      subtitle: "Deep Learning & Vision",
+      description: "MONAI, PyTorch, YOLO & NLP",
+      badge: "AI & ML",
       color: "from-rose-500/20 to-pink-500/20",
       borderColor: "border-rose-500/30",
     },
@@ -108,7 +109,7 @@ export const AboutSection: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="mt-4 text-slate-400 text-base sm:text-lg leading-relaxed"
           >
-            Passionate Software Engineer dedicated to solving high-impact problems across Medical Artificial Intelligence, Native Android Development, and Cloud Systems.
+            Passionate Full Stack Developer dedicated to engineering responsive web platforms, native Android applications, scalable backend microservices, and AI solutions.
           </motion.p>
         </div>
 
@@ -139,7 +140,7 @@ export const AboutSection: React.FC = () => {
                     DINNEPATI SINDHU PRASAD
                   </h3>
                   <p className="text-xs text-cyan-400 font-mono mt-1">
-                    Software & Cloud Engineer
+                    Full Stack Developer & Software Engineer
                   </p>
 
                   <div className="mt-4 flex flex-wrap justify-center gap-2">
@@ -147,7 +148,7 @@ export const AboutSection: React.FC = () => {
                       B.E CSE 2027
                     </span>
                     <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                      CGPA 8.93
+                      CGPA 8.89
                     </span>
                     <span className="px-2.5 py-1 rounded-full text-[10px] font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
                       Chennai, India
@@ -188,12 +189,12 @@ export const AboutSection: React.FC = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 {[
-                  "Medical 3D Neural Segmentation (MONAI)",
+                  "Modern Full Stack Web Apps (React / Next.js)",
+                  "Robust Backend Microservices (FastAPI / Node)",
                   "Native Android Apps (Kotlin / Compose)",
-                  "Serverless Cloud Deployments (AWS / GCP)",
-                  "Real-time Computer Vision (YOLO / OpenCV)",
-                  "Robust Backend Systems (FastAPI / Flask)",
-                  "Strong Foundations in DSA & OOP",
+                  "Serverless Cloud Deployments (Docker / Cloud Run)",
+                  "Medical 3D Neural Segmentation (MONAI / PyTorch)",
+                  "Strong Foundations in DSA & Web Architecture",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-2 text-xs sm:text-sm text-slate-300">
                     <CheckCircle2 className="w-4 h-4 text-cyan-400 flex-shrink-0" />

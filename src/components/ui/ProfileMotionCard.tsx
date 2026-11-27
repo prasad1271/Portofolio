@@ -102,7 +102,7 @@ export const ProfileMotionCard: React.FC<ProfileMotionCardProps> = ({
           </div>
 
           <div className="px-3 py-1 rounded-full text-[10px] font-bold font-mono bg-blue-500/10 text-blue-400 border border-blue-500/30">
-            B.E CSE • 8.93 CGPA
+            B.E CSE • 8.89 CGPA
           </div>
         </div>
 
@@ -113,7 +113,7 @@ export const ProfileMotionCard: React.FC<ProfileMotionCardProps> = ({
           <div className="relative w-full h-[360px] sm:h-[420px] overflow-hidden bg-slate-950">
             <Image
               src={profilePhoto}
-              alt="Dinnepati Sindhu Prasad - Software Engineer & Cloud Engineer"
+              alt="Dinnepati Sindhu Prasad - Full Stack Developer & Software Engineer"
               fill
               quality={95}
               priority
@@ -155,7 +155,7 @@ export const ProfileMotionCard: React.FC<ProfileMotionCardProps> = ({
                 DINNEPATI SINDHU PRASAD
               </h4>
               <p className="text-[11px] text-cyan-400 font-mono mt-0.5">
-                Software Engineer • Cloud Engineer • Cyber & Networks
+                Full Stack Developer • Software Engineer • Cloud & Mobile
               </p>
             </div>
             <Sparkles className="w-4 h-4 text-amber-400" />

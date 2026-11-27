@@ -47,13 +47,13 @@ export const TimelineSection: React.FC = () => {
       subtitle: "SIMATS Engineering (Saveetha University)",
       date: "2023 – 2027",
       location: "Chennai, India",
-      description: "Academic standout maintaining an 8.93 / 10 CGPA distinction, specializing in Artificial Intelligence, Mobile Engineering, and Cloud Systems.",
-      badge: "8.93 CGPA",
+      description: "Academic standout maintaining an 8.89 / 10 CGPA distinction, specializing in Full Stack Development, Cloud Systems, and Mobile Engineering.",
+      badge: "8.89 CGPA",
       highlights: [
-        "Specialized in AI & ML, Mobile Computing, Data Structures & Algorithms, and Cloud Infrastructure.",
+        "Specialized in Full Stack Web Development, Mobile Computing, Data Structures & Algorithms, and Cloud Systems.",
         "Engineered PDD_APP: Flagship 3D Medical Neural Mesh Segmentation platform.",
       ],
-      skills: ["Python", "Java", "Kotlin", "FastAPI", "MONAI", "PyTorch", "Cloud Run"],
+      skills: ["React", "Next.js", "TypeScript", "Python", "FastAPI", "Kotlin", "Cloud Run"],
     },
     {
       id: "edu-inter",
